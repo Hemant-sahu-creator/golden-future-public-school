@@ -1,0 +1,6 @@
+{
+  "name": "Golden Future Public School",
+  "description": "Official portal for Golden Future Public School, Noida - Excellence in Education, Admissions, Facilities, Gallery, News & Notices, and Admin CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
